@@ -8,7 +8,9 @@ const nextConfig = {
   async redirects() {
     return ['about', 'services', 'portfolio', 'contact', 'privacy', 'terms']
       .map((p) => ({ source: `/${p}.html`, destination: `/${p}`, permanent: true }))
-      .concat({ source: '/index.html', destination: '/', permanent: true });
+      .concat({ source: '/index.html', destination: '/', permanent: true })
+      // one canonical host: www.baitsystematics.com -> baitsystematics.com
+      .concat({ source: '/:path*', has: [{ type: 'host', value: 'www.baitsystematics.com' }], destination: 'https://baitsystematics.com/:path*', permanent: true });
   },
 };
 
