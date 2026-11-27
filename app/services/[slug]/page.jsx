@@ -15,6 +15,20 @@ export function generateStaticParams() {
 
 const imageOf = (s) => s.img || `/services/${s.id}-premium.png`;
 
+// Extra local content for services people search for by city (from Search Console queries).
+const LOCAL = {
+  erp: {
+    eyebrow: 'ERP SYSTEMS IN MANCHESTER AND THE UK',
+    title: 'ERP software for Manchester and UK businesses.',
+    paras: [
+      'Growing UK companies often outgrow spreadsheets and disconnected tools long before they can justify a large enterprise ERP. We build custom ERP systems for Manchester and UK businesses that bring stock, purchasing, sales, invoicing, finance, HR and reporting into one system designed around how your team already works.',
+      'Unlike off-the-shelf ERP, you only pay for the modules you need, there are no per-user licence fees, and the system can connect to the tools you already use — Xero or QuickBooks for accounting, Shopify or WooCommerce for online sales, and courier, payment and CRM platforms. Your data stays in UK or EU cloud hosting, with role-based access and audit trails.',
+      'Typical projects include ERP for wholesalers and distributors, manufacturing and production tracking, multi-branch retail, and service businesses that need job, staff and invoice management. You get a Manchester point of contact, fixed quotes in pounds, and support after go-live from the same team that built it.',
+    ],
+  },
+};
+
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const s = serviceBySlug(slug);
@@ -113,7 +127,21 @@ export default async function ServiceDetail({ params }) {
           </div>
         </section>
 
-        <section className="sf-sv sf-sv-alt" aria-labelledby="sv-faq">
+        {LOCAL[s.id] && (
+          <section className="sf-sv sf-sv-alt" aria-labelledby="sv-local">
+            <div className="sf-sv-wrap sf-sv-grid">
+              <div>
+                <span className="sf-featured-services-eyebrow">{LOCAL[s.id].eyebrow}</span>
+                <h2 id="sv-local">{LOCAL[s.id].title}</h2>
+              </div>
+              <div>{LOCAL[s.id].paras.map((p) => <p key={p}>{p}</p>)}
+                <Link className="sf-about-text-link" href="/software-company-manchester">Our Manchester office<ArrowUpRight size={18} aria-hidden="true" /></Link>
+              </div>
+            </div>
+          </section>
+        )}
+
+        <section className="sf-sv" aria-labelledby="sv-faq">
           <div className="sf-sv-wrap sf-sv-grid">
             <div>
               <span className="sf-featured-services-eyebrow">QUESTIONS</span>
