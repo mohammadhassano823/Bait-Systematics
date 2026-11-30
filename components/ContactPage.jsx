@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowUpRight, MessageCircle, Phone, Mail, MapPin, Send, Check, Clock3, ShieldCheck, KeyRound, Zap } from 'lucide-react';
 import SiteFooter from '@/components/SiteFooter';
 import { NEED_OPTIONS } from '@/lib/services';
+import { COUNTRIES, guessCountry } from '@/lib/countries';
 
 const WHATSAPP = '923110429799';
 const PHONE = '+92 311 0429799';
@@ -39,21 +40,26 @@ const FAQ = [
 ];
 
 // Classic query form: everything filled in is sent to our WhatsApp number as one message.
+const START_OPTIONS = ['As soon as possible', 'Within a month', 'In 1–3 months', 'Just exploring ideas'];
+
 function QueryForm() {
-  const [f, setF] = useState({ name: '', phone: '', email: '', company: '', need: '', budget: '', message: '' });
+  const [f, setF] = useState({ name: '', country: 'PK', phone: '', email: '', company: '', need: '', start: '', message: '' });
   const [sent, setSent] = useState(false);
   const set = (k) => (e) => setF((v) => ({ ...v, [k]: e.target.value }));
+  // pre-select the visitor's country from their time zone
+  useEffect(() => { setF((v) => ({ ...v, country: guessCountry() })); }, []);
+  const country = COUNTRIES.find((c) => c.iso === f.country) || COUNTRIES[0];
 
   const submit = (e) => {
     e.preventDefault();
     const lines = [
       '*New enquiry — baitsystematics.com*',
       `Name: ${f.name}`,
-      `Phone: ${f.phone}`,
+      `Phone: ${f.phone.trim().startsWith("+") ? f.phone.trim() : `${country.dial} ${f.phone.trim().replace(/^0+/, "")}`} (${country.name})`,
       f.email && `Email: ${f.email}`,
       f.company && `Company: ${f.company}`,
       f.need && `Service: ${f.need}`,
-      f.budget && `Budget: ${f.budget}`,
+      f.start && `Start: ${f.start}`,
       `Message: ${f.message}`,
     ].filter(Boolean);
     window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
@@ -64,11 +70,20 @@ function QueryForm() {
     <form className="sf-cx-form" onSubmit={submit}>
       <div className="sf-cx-form-grid">
         <label><span>Full name *</span><input required value={f.name} onChange={set('name')} autoComplete="name" placeholder="Your name" /></label>
-        <label><span>Phone / WhatsApp *</span><input required type="tel" value={f.phone} onChange={set('phone')} autoComplete="tel" placeholder="+92 300 0000000" /></label>
+        <div className="sf-cx-phone-field">
+          <span id="cx-phone-label">Phone / WhatsApp *</span>
+          <div className="sf-cx-phone">
+            <select value={f.country} onChange={set('country')} aria-label="Country code" autoComplete="tel-country-code">
+              {COUNTRIES.map((c) => <option key={c.iso} value={c.iso}>{c.flag} {c.dial} {c.name}</option>)}
+            </select>
+            <span className="sf-cx-dial" aria-hidden="true">{country.flag} {country.dial}</span>
+            <input required type="tel" value={f.phone} onChange={set('phone')} autoComplete="tel-national" placeholder="Phone number" aria-labelledby="cx-phone-label" inputMode="tel" />
+          </div>
+        </div>
         <label><span>Email</span><input type="email" value={f.email} onChange={set('email')} autoComplete="email" placeholder="you@company.com" /></label>
         <label><span>Company</span><input value={f.company} onChange={set('company')} autoComplete="organization" placeholder="Business name" /></label>
         <label><span>Service</span><select value={f.need} onChange={set('need')}><option value="">Choose a service</option>{NEED_OPTIONS.map((o) => <option key={o}>{o}</option>)}</select></label>
-        <label><span>Budget</span><select value={f.budget} onChange={set('budget')}><option value="">Choose a range</option>{['Under $1k', '$1k–$5k', '$5k–$15k', '$15k+', 'Not sure yet'].map((o) => <option key={o}>{o}</option>)}</select></label>
+        <label><span>When would you like to start?</span><select value={f.start} onChange={set('start')}><option value="">Choose a timeline</option>{START_OPTIONS.map((o) => <option key={o}>{o}</option>)}</select></label>
         <label className="sf-cx-form-full"><span>Project details *</span><textarea required rows={5} value={f.message} onChange={set('message')} placeholder="What do you want to build, by when, and anything else we should know" /></label>
       </div>
       <div className="sf-cx-form-foot">
@@ -80,12 +95,13 @@ function QueryForm() {
 }
 
 function LocalTime() {
-  const [time, setTime] = useState('');
+  const [time, setTime] = useState(null);
   useEffect(() => {
-    const fmt = () => setTime(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Karachi' }).format(new Date()));
+    const at = (timeZone) => new Intl.DateTimeFormat('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone }).format(new Date());
+    const fmt = () => setTime({ fsd: at('Asia/Karachi'), uk: at('Europe/London') });
     fmt(); const t = setInterval(fmt, 30000); return () => clearInterval(t);
   }, []);
-  return time ? <>It’s {time} in Faisalabad</> : <>Faisalabad, Pakistan</>;
+  return time ? <>{time.fsd} in Faisalabad · {time.uk} in Manchester</> : <>Faisalabad · Manchester</>;
 }
 
 export default function ContactPage() {

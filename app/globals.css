@@ -2516,3 +2516,13 @@ a.sf-cx-card:hover{border-color:#EF0800;translate:0 -3px}
 .sf-gr-card:hover{border-color:#EF0800;translate:0 -3px}
 .sf-sv-chips span{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid #2E2E2E;font-size:15px;font-weight:700;color:#E0E0E0}
 .sf-sv-grid p a{color:#FF8A82!important;font-weight:700}
+/* Contact form: country code + phone */
+.sf-cx-phone-field{display:flex;flex-direction:column;padding-top:18px}
+.sf-cx-phone-field>span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8A8A8A}
+.sf-cx-phone{position:relative;display:flex;align-items:stretch;gap:12px}
+.sf-cx-dial{flex:none;display:flex;align-items:center;gap:6px;width:112px;min-height:48px;padding:10px 22px 10px 0;border-bottom:1px solid #333;font-size:17px;color:#fff;background:linear-gradient(45deg,transparent 50%,#8A8A8A 50%) calc(100% - 9px) 50%/5px 5px no-repeat,linear-gradient(135deg,#8A8A8A 50%,transparent 50%) calc(100% - 4px) 50%/5px 5px no-repeat;pointer-events:none}
+.sf-cx-phone select{position:absolute;left:0;top:0;bottom:0;width:112px;opacity:0;cursor:pointer;z-index:1}
+.sf-cx-phone select:focus+.sf-cx-dial{border-bottom-color:#EF0800}
+.sf-cx-phone input{flex:1;min-width:0}
+.sf-cx-form .sf-cx-phone input{min-height:48px;padding:10px 0;border:0;border-bottom:1px solid #333;border-radius:0;background:transparent;color:#fff;font:inherit;font-size:17px;outline:none}
+.sf-cx-form .sf-cx-phone input:focus{border-bottom-color:#EF0800}
