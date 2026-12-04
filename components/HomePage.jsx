@@ -225,7 +225,7 @@ export default class HomePage extends Component {
 <span className="sf-hero-client-label">Trusted by<strong>growing brands</strong></span>
 </div>
 <h1 style={{ margin: "26px 0 0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "800", lineHeight: "0.98", letterSpacing: "-0.04em" }}>
-<span className="sf-hero-seo"><b>Bait Systematics</b> — software house in Manchester &amp; Faisalabad</span>
+<span className="sf-hero-seo"><b>Bait Systematics</b> — software house in <Link href="/software-company-manchester">Manchester</Link> &amp; <Link href="/software-house-faisalabad">Faisalabad</Link></span>
 <span className="sf-mask"><span className="sf-rise" style={{ animationDelay: ".1s" }}>Build.</span></span>
 <span className="sf-mask"><span className="sf-rise" style={{ animationDelay: ".2s" }}>Innovate.</span></span>
 <span className="sf-mask"><span className="sf-rise" style={{ animationDelay: ".3s" }}><span style={{ color: v.accent }}>Grow.</span></span></span>

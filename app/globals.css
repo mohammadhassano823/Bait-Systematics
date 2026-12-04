@@ -2526,3 +2526,4 @@ a.sf-cx-card:hover{border-color:#EF0800;translate:0 -3px}
 .sf-cx-phone input{flex:1;min-width:0}
 .sf-cx-form .sf-cx-phone input{min-height:48px;padding:10px 0;border:0;border-bottom:1px solid #333;border-radius:0;background:transparent;color:#fff;font:inherit;font-size:17px;outline:none}
 .sf-cx-form .sf-cx-phone input:focus{border-bottom-color:#EF0800}
+.sf-hero-seo a{color:#fff!important;text-decoration:underline;text-decoration-color:#EF0800;text-underline-offset:4px}.sf-hero-seo a:hover{color:#FF8A82!important}
