@@ -47,11 +47,43 @@ const c = {
       ],
       link: ['/services/web-application-development', 'Web and app development'],
     },
+    {
+      eyebrow: 'ERP AND BUSINESS SYSTEMS', title: 'ERP, inventory and business software for UK companies.',
+      paras: [
+        'Wholesalers, distributors, manufacturers and multi-site retailers across Greater Manchester use spreadsheets long after they have outgrown them. We build custom ERP, inventory and stock management systems that bring purchasing, sales, invoicing and reporting into one place — with no per-user licence fees.',
+        'Systems connect to the tools UK businesses already use, such as Xero, QuickBooks, Sage, Shopify and courier platforms, and are hosted in UK or EU data centres.',
+      ],
+      link: ['/services/erp-software-development', 'ERP software development'],
+    },
+    {
+      eyebrow: 'E-COMMERCE IN MANCHESTER', title: 'Online stores that sell across the UK.',
+      paras: [
+        'Shopify, WooCommerce and custom online stores for Manchester brands — with Stripe, PayPal, Apple Pay and Klarna checkout, Royal Mail and courier integration, VAT-ready invoices and stock that stays in sync with your shop.',
+      ],
+      link: ['/services/ecommerce-website-development', 'E-commerce development'],
+    },
+    {
+      eyebrow: 'SEO AND DIGITAL MARKETING', title: 'SEO and Google Ads for Manchester businesses.',
+      paras: [
+        'We help Manchester companies rank on Google for the services they sell — local SEO, Google Business Profile optimisation, content and technical fixes — and run Google Ads and Facebook and Instagram campaigns aimed at customers across Greater Manchester and the UK.',
+        'You get honest monthly reports showing enquiries and cost per lead, not vanity numbers.',
+      ],
+      link: ['/services/seo-services', 'SEO services'],
+    },
+    {
+      eyebrow: 'AREAS WE COVER', title: 'Serving Greater Manchester and the whole UK.',
+      paras: [
+        'From our base in Levenshulme, Manchester (M19) we work with businesses across Manchester city centre, Salford, Stockport, Trafford, Didsbury, Chorlton, Stretford, Altrincham, Sale, Oldham, Rochdale, Bolton, Bury and Wigan — and remotely with companies in London, Birmingham, Leeds, Liverpool and the rest of the UK.',
+        'Meetings can be in person in Manchester, or by Zoom, Google Meet, Teams or WhatsApp — whatever suits you.',
+      ],
+    },
   ],
   faqs: [
     { q: 'Where is Bait Systematics in Manchester?', a: 'Our UK office is at 20 Marcliffe Drive, Manchester M19 3XD. We are available Monday to Friday, 9 am to 3 pm UK time, and by appointment.' },
     { q: 'How much does a website or app cost in the UK?', a: 'Every project is different. After a free consultation we give you a fixed, itemised quote in pounds — that is exactly what you pay, with no hidden extras.' },
     { q: 'Who actually builds the software?', a: 'Our own engineering team in Faisalabad, led by co-founder and lead engineer Muhammad Adil. Nothing is outsourced to third parties, and you get regular demos throughout.' },
+    { q: 'Do you work with businesses outside Manchester?', a: 'Yes. We work with companies across Greater Manchester — Salford, Stockport, Trafford, Bolton and more — and remotely with clients all over the UK and worldwide.' },
+    { q: 'Can you build an ERP or inventory system for my UK business?', a: 'Yes. We build custom ERP, inventory and stock systems that connect to Xero, QuickBooks, Sage, Shopify and courier platforms, with UK or EU hosting and no per-user licence fees.' },
     { q: 'Do you offer support after launch?', a: 'Yes. Monthly plans cover hosting, monitoring, security updates and new features, so your website or app keeps improving.' },
   ],
   ctaTitle: <>Looking for a software company in <em>Manchester?</em></>,
