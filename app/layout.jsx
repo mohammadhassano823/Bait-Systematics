@@ -50,7 +50,8 @@ const jsonLd = {
       image: `${SITE_URL}/images/og-image.png`, logo: `${SITE_URL}/images/bait-logo-square.png`, telephone: o.phone, url: `${SITE_URL}${o.page}`, email: BUSINESS.email, parentOrganization: { '@id': `${SITE_URL}/#org` },
       address: { '@type': 'PostalAddress', streetAddress: o.street, addressLocality: o.city, addressRegion: o.region, postalCode: o.postal, addressCountry: o.country },
       openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: o.days, opens: o.opens, closes: o.closes }],
-      areaServed: 'Worldwide',
+      hasMap: `https://maps.google.com/?q=${encodeURIComponent(`${o.street}, ${o.city}`)}`,
+      areaServed: [{ '@type': 'City', name: o.city }, { '@type': 'Country', name: o.country === 'PK' ? 'Pakistan' : 'United Kingdom' }, 'Worldwide'],
     })),
   ],
 };

@@ -3,14 +3,14 @@ import { pageMeta } from '@/lib/seo';
 
 const PATH = '/software-house-faisalabad';
 
-export const metadata = pageMeta({"title":"Software House in Faisalabad, Madina Town | Bait Systematics","description":"Bait Systematics is a software house in Madina Town, Faisalabad: website design, app development, AI software, POS and pharmacy systems, SEO and ads.","path":"/software-house-faisalabad"});
+export const metadata = pageMeta({"title":"Software House in Faisalabad (FSD) | Software Company | Bait Systematics","description":"Bait Systematics is a software house and software company in Madina Town, Faisalabad (FSD), Pakistan: websites, mobile apps, ERP, POS, pharmacy and school software, SEO and ads. Fixed quotes, visit our office.","path":"/software-house-faisalabad"});
 
 const c = {
   path: PATH, crumb: 'Software house in Faisalabad', office: 0, city: 'Faisalabad',
   title: 'Software House in Faisalabad — Bait Systematics',
   eyebrow: 'Bait Systematics · Madina Town, Faisalabad',
   h1: <>Software house in <em>Faisalabad.</em></>,
-  lede: 'Bait Systematics builds websites, mobile apps, AI-powered software and business systems for Faisalabad companies — from our office in 14-Z Commercial Market, Madina Town. Part of BAIT International Group, trusted since 1967.',
+  lede: 'Bait Systematics is a software house in Faisalabad (FSD) that builds websites, mobile apps, AI-powered software and business systems for Faisalabad companies — from our office in 14-Z Commercial Market, Madina Town. Part of BAIT International Group, trusted since 1967.',
   image: '/images/about-office.jpg',
   bullets: ['14-Z Commercial Market, Madina Town', 'Meet the founders in person', 'Urdu & English communication'],
   whyEyebrow: 'WHY FAISALABAD BUSINESSES CHOOSE US',
@@ -63,6 +63,22 @@ const c = {
       ],
       link: ['/services/seo-services', 'SEO services'],
     },
+    {
+      eyebrow: 'SOFTWARE HOUSES IN FAISALABAD', title: 'How to choose between software houses in Faisalabad.',
+      paras: [
+        'There are many software houses and software companies in Faisalabad, from freelancers working from home to teams with real offices. Before you hire one, check four things: a physical office you can visit, live projects you can open and test, a fixed written quote, and support after launch.',
+        'Bait Systematics ticks all four. Our office is in 14-Z Commercial Market, Madina Town; our live work includes property portals, career platforms, automotive marketplaces and online stores for clients in Pakistan, the UK, the US, the UAE, Malaysia, Mauritius and Japan; and every project comes with a fixed, itemised quote and ongoing support.',
+      ],
+      link: ['/portfolio', 'See our live projects'],
+    },
+    {
+      eyebrow: 'AREAS WE COVER IN FSD', title: 'Serving all of Faisalabad and nearby cities.',
+      paras: [
+        'From our office in Madina Town we work with businesses across Faisalabad (FSD): D Ground, Peoples Colony, Susan Road, Kohinoor City, Gulberg, Civil Lines, Jinnah Colony, Samanabad, Canal Road, Satiana Road, Jaranwala Road, Sargodha Road and the industrial estates on Sheikhupura Road.',
+        'We also serve clients in Jhang, Chiniot, Toba Tek Singh, Gojra, Sargodha, Lahore and the rest of Pakistan — meetings in person in Faisalabad, or on WhatsApp, Zoom and Google Meet anywhere else.',
+      ],
+      link: ['/contact', 'Book a free consultation'],
+    },
   ],
   faqs: [
     { q: 'Which is the best software house in Faisalabad?', a: 'The best choice depends on your project, but look for a software house with a real office you can visit, fixed written quotes, references from local clients and support after launch. Bait Systematics offers all of these from 14-Z Commercial Market, Madina Town, with the backing of BAIT International Group since 1967.' },
@@ -70,6 +86,8 @@ const c = {
     { q: 'Where is Bait Systematics in Faisalabad?', a: 'Our Faisalabad office is at 14-Z Commercial Market, Madina Town, Faisalabad. You are welcome to visit Monday to Saturday, 9 am to 6 pm — message us on WhatsApp first so a founder is available.' },
     { q: 'What does a website or software cost in Faisalabad?', a: 'It depends on what you need. After a free 30-minute consultation we give you a fixed, itemised quote in rupees or dollars, and that is exactly what you pay.' },
     { q: 'Do you build pharmacy, inventory and POS software?', a: 'Yes. We build pharmacy systems with batch and expiry tracking, multi-branch inventory, POS for shops and restaurants, and school management systems — all with Urdu-friendly training and local support.' },
+    { q: 'Are you a software company in Faisalabad or only a web design agency?', a: 'We are a full software house and software company in Faisalabad (FSD). Alongside websites we build mobile apps, ERP, inventory, POS, pharmacy and school management software, AI tools and CRM solutions, for local businesses and international clients.' },
+    { q: 'Do you work with businesses outside Faisalabad?', a: 'Yes. Besides Faisalabad we work with clients in Lahore, Islamabad, Karachi and the rest of Pakistan, and internationally through our Manchester, UK office.' },
     { q: 'Can you also do SEO and Facebook ads for my business?', a: 'Yes. Our marketing team runs SEO, Google Ads and Facebook & Instagram campaigns so customers in Faisalabad and across Pakistan can find you.' },
   ],
   ctaTitle: <>Looking for a software house in <em>Faisalabad?</em></>,
