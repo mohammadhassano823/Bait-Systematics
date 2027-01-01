@@ -9,7 +9,6 @@ import { POSTS, postBySlug, fmtDate } from '@/lib/blog';
 import { SITE_URL } from '@/lib/site';
 import { JsonLd, breadcrumbLd, faqLd, pageMeta } from '@/lib/seo';
 
-export const dynamicParams = false;
 export function generateStaticParams() { return POSTS.map((p) => ({ slug: p.slug })); }
 
 export async function generateMetadata({ params }) {
