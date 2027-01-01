@@ -49,6 +49,7 @@ export default function LocationPage({ c }) {
               <div>
                 {x.paras.map((p) => <p key={p}>{p}</p>)}
                 {x.link && <Link className="sf-about-text-link" href={x.link[0]}>{x.link[1]}<ArrowUpRight size={18} aria-hidden="true" /></Link>}
+                {x.link2 && <><br /><Link className="sf-about-text-link" href={x.link2[0]}>{x.link2[1]}<ArrowUpRight size={18} aria-hidden="true" /></Link></>}
               </div>
             </div>
           </section>

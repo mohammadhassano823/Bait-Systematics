@@ -54,6 +54,7 @@ const c = {
         'Systems connect to the tools UK businesses already use, such as Xero, QuickBooks, Sage, Shopify and courier platforms, and are hosted in UK or EU data centres.',
       ],
       link: ['/services/erp-software-development', 'ERP software development'],
+      link2: ['/blog/erp-system-cost-uk', 'Guide: ERP system cost for UK small businesses'],
     },
     {
       eyebrow: 'E-COMMERCE IN MANCHESTER', title: 'Online stores that sell across the UK.',

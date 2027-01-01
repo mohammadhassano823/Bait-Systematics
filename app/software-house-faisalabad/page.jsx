@@ -38,6 +38,7 @@ const c = {
         'We design and build business websites, WordPress sites and online stores with Urdu-friendly content, mobile-first layouts, WhatsApp buttons, local payment options such as JazzCash, Easypaisa and bank transfer, and SEO set up from day one so you can be found when people search for your business.',
       ],
       link: ['/services/website-design-development', 'Website design services'],
+      link2: ['/blog/website-cost-in-pakistan', 'Guide: website cost in Pakistan'],
     },
     {
       eyebrow: 'APP DEVELOPMENT IN FAISALABAD', title: 'Mobile app development for Faisalabad businesses.',
@@ -54,6 +55,7 @@ const c = {
         'Every system comes with training for your staff in Urdu or English, and support after launch from a team that is only a short drive away.',
       ],
       link: ['/services/inventory-management-system', 'Inventory and business systems'],
+      link2: ['/blog/pharmacy-software-pakistan', 'Guide: pharmacy software in Pakistan'],
     },
     {
       eyebrow: 'DIGITAL MARKETING IN FAISALABAD', title: 'SEO, Google Ads and Facebook ads that bring enquiries.',
@@ -70,6 +72,7 @@ const c = {
         'Bait Systematics ticks all four. Our office is in 14-Z Commercial Market, Madina Town; our live work includes property portals, career platforms, automotive marketplaces and online stores for clients in Pakistan, the UK, the US, the UAE, Malaysia, Mauritius and Japan; and every project comes with a fixed, itemised quote and ongoing support.',
       ],
       link: ['/portfolio', 'See our live projects'],
+      link2: ['/blog/choose-software-house-faisalabad', 'Guide: 8 checks before hiring a software house'],
     },
     {
       eyebrow: 'AREAS WE COVER IN FSD', title: 'Serving all of Faisalabad and nearby cities.',
