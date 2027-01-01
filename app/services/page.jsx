@@ -29,7 +29,7 @@ export default function ServicesPage() {
     <div className={`sf ${styles.page}`} id="top">
       <header className="nav"><nav className={`nav-in ${styles.nav}`} aria-label="Main">
         <Link className="brand" href="/"><img src="/images/bait-systematics-logo.png" alt="Bait Systematics" className="sf-brand-logo" width="1000" height="228" /></Link>
-        <div className={`nav-links ${styles.navLinks}`}><Link className="nl" href="/">Home</Link><Link className="nl" href="/about">About</Link><Link className="nl on" aria-current="page" href="/services">Services</Link><Link className="nl" href="/portfolio">Work</Link><Link className="nl" href="/contact">Contact</Link></div>
+        <div className={`nav-links ${styles.navLinks}`}><Link className="nl" href="/">Home</Link><Link className="nl" href="/about">About</Link><Link className="nl on" aria-current="page" href="/services">Services</Link><Link className="nl" href="/portfolio">Work</Link><Link className="nl" href="/blog">Blog</Link><Link className="nl" href="/contact">Contact</Link></div>
         <Link className={`btn ${styles.navCta}`} href="/contact">Let’s talk <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </nav></header>
 

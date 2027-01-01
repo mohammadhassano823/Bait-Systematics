@@ -1,5 +1,6 @@
 import { SITE_URL } from '@/lib/site';
 import { SERVICES, SERVICE_SLUGS } from '@/lib/services';
+import { POSTS } from '@/lib/blog';
 
 // /sitemap.xml — every page Google should index, with its key images.
 export default function sitemap() {
@@ -14,6 +15,8 @@ export default function sitemap() {
     { path: '/about', priority: 0.8, freq: 'monthly', images: [img('/team/muhammad-hassan-co-founder-bait-systematics.jpg'), img('/team/muhammad-adil-co-founder-bait-systematics.jpg')] },
     { path: '/portfolio', priority: 0.8, freq: 'monthly' },
     { path: '/contact', priority: 0.8, freq: 'yearly' },
+    { path: '/blog', priority: 0.7, freq: 'weekly' },
+    ...POSTS.map((p) => ({ path: `/blog/${p.slug}`, priority: 0.7, freq: 'monthly' })),
     ...SERVICES.map((s) => ({ path: `/services/${SERVICE_SLUGS[s.id]}`, priority: 0.8, freq: 'monthly', images: [img(s.img || `/services/${s.id}-premium.png`)] })),
     { path: '/privacy', priority: 0.3, freq: 'yearly' },
     { path: '/terms', priority: 0.3, freq: 'yearly' },

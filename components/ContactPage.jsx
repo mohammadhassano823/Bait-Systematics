@@ -109,7 +109,7 @@ export default function ContactPage() {
     <div className="sf">
       <header className="nav"><nav aria-label="Main" className="nav-in">
         <Link className="brand" href="/"><img src="/images/bait-systematics-logo.png" alt="Bait Systematics" className="sf-brand-logo" width="1000" height="228" /></Link>
-        <div className="nav-links"><Link className="nl" href="/">Home</Link><Link className="nl" href="/about">About</Link><Link className="nl" href="/services">Services</Link><Link className="nl" href="/portfolio">Work</Link><Link className="nl on" href="/contact">Contact</Link></div>
+        <div className="nav-links"><Link className="nl" href="/">Home</Link><Link className="nl" href="/about">About</Link><Link className="nl" href="/services">Services</Link><Link className="nl" href="/portfolio">Work</Link><Link className="nl" href="/blog">Blog</Link><Link className="nl on" href="/contact">Contact</Link></div>
         <a className="btn" href="#form">Book a call <ArrowUpRight size={14} strokeWidth={2.6} aria-hidden="true" /></a>
       </nav></header>
 

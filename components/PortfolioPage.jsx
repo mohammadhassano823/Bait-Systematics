@@ -28,7 +28,7 @@ export default class PortfolioPage extends Component {
 
 <header className="nav"><nav aria-label="Main" className="nav-in">
 <Link className="brand" href="/"><img src="/images/bait-systematics-logo.png" alt="Bait Systematics" className="sf-brand-logo" width="1000" height="228" /></Link>
-<div className="nav-links"><Link className="nl" href="/">Home</Link><Link className="nl" href="/about">About</Link><Link className="nl" href="/services">Services</Link><Link className="nl on" href="/portfolio">Work</Link><Link className="nl" href="/contact">Contact</Link></div>
+<div className="nav-links"><Link className="nl" href="/">Home</Link><Link className="nl" href="/about">About</Link><Link className="nl" href="/services">Services</Link><Link className="nl on" href="/portfolio">Work</Link><Link className="nl" href="/blog">Blog</Link><Link className="nl" href="/contact">Contact</Link></div>
 <Link className="btn" href="/contact">Book a call <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></Link>
 </nav></header>
 

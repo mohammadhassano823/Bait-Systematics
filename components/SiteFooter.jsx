@@ -37,6 +37,7 @@ export default function SiteFooter() {
               <Link className="sf-fl" href="/">Home</Link>
               <Link className="sf-fl" href="/about">About</Link>
               <Link className="sf-fl" href="/portfolio">Portfolio</Link>
+              <Link className="sf-fl" href="/blog">Blog</Link>
               <Link className="sf-fl" href="/contact">Contact</Link>
               <Link className="sf-fl" href="/software-house-faisalabad">Software house Faisalabad</Link>
               <Link className="sf-fl" href="/software-company-manchester">Software company Manchester</Link>

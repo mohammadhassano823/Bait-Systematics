@@ -203,6 +203,7 @@ export default class HomePage extends Component {
 <Link className="sf-nl" href="/services">Services</Link>
 <Link className="sf-nl" href="/portfolio">Work</Link>
 <a className="sf-nl" href="#pricing">Pricing</a>
+<Link className="sf-nl" href="/blog">Blog</Link>
 <Link className="sf-nl" href="/contact">Contact</Link>
 </div>
 <a className="sf-btn" href="/contact" style={{ display: "inline-flex", alignItems: "center", gap: "8px", minHeight: "46px", padding: "0 22px", borderRadius: "999px", background: v.accent, color: '#FFFFFF', fontWeight: "700", fontSize: "14.5px", textDecoration: "none" }}>Book a call
