@@ -1,6 +1,6 @@
 import './globals.css';
 import CookieConsent from '@/components/CookieConsent';
-import { SITE_URL, BUSINESS, SOCIAL } from '@/lib/site';
+import { SITE_URL, BUSINESS, SOCIAL, ADSENSE_CLIENT } from '@/lib/site';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,6 +21,8 @@ export const metadata = {
   robots: { index: true, follow: true },
   // Google Search Console "HTML tag" verification code goes in NEXT_PUBLIC_GSC_VERIFICATION
   verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : undefined,
+  // AdSense site verification
+  ...(ADSENSE_CLIENT ? { other: { 'google-adsense-account': ADSENSE_CLIENT } } : {}),
 };
 
 // Structured data so Google understands the business, its two offices and contact details.
@@ -66,6 +68,8 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap"
         />
+        {/* Google AdSense (Auto ads). Consent for UK/EEA visitors is handled by Google's own CMP, set up in AdSense > Privacy & messaging. */}
+        {ADSENSE_CLIENT && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossOrigin="anonymous" />}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>
       <body>
